@@ -144,6 +144,77 @@
       "alt": "Elaine relaxing on a brown bean bag in a balcony corner",
       "label": "Ruang Selesa studio work · AI presenter and AI-generated scene",
       "content_id": "RS-005"
+    },
+    {
+      "category": "sharing-video",
+      "content_id": "RS-006",
+      "title": "Kuali leper - tengok tapaknya dulu",
+      "caption": "Two things to check when shopping for a frying pan.",
+      "completed_at": "2026-11-30T14:27:59+08:00",
+      "cleared_for_public": true,
+      "alt": "Kuali leper - tengok tapaknya dulu",
+      "label": "Ruang Selesa studio work · AI presenter",
+      "type": "video",
+      "media": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu.mp4",
+      "poster": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu-poster.jpg"
+    },
+    {
+      "category": "product-reel",
+      "content_id": "RS-007",
+      "title": "Founder's own idea",
+      "caption": "Lift the steamer easily without burning your hands.",
+      "completed_at": "2026-11-30T09:12:51+00:00",
+      "cleared_for_public": true,
+      "alt": "Founder's own idea",
+      "label": "Ruang Selesa studio work · AI presenter",
+      "type": "video",
+      "media": "assets/media/product-rs007-founder-s-own-idea.mp4",
+      "poster": "assets/media/product-rs007-founder-s-own-idea-poster.jpg"
+    },
+    {
+      "category": "slideshow",
+      "content_id": "RS-008",
+      "title": "The gap beside the fridge",
+      "caption": "Save space and time in your kitchen.",
+      "completed_at": "2026-11-30T16:29:16+08:00",
+      "cleared_for_public": true,
+      "alt": "The gap beside the fridge",
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "type": "video",
+      "media": "assets/media/slideshow-rs008-the-gap-beside-the-fridge.mp4",
+      "poster": "assets/media/slideshow-rs008-the-gap-beside-the-fridge-poster.jpg"
+    },
+    {
+      "category": "carousel",
+      "content_id": "RS-009",
+      "title": "Founder's own idea",
+      "caption": "Measure your wall space before you buy.",
+      "completed_at": "2026-11-30T16:58:55+08:00",
+      "cleared_for_public": true,
+      "alt": "Founder's own idea",
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "type": "carousel",
+      "slides": [
+        "assets/media/carousel-rs009-founder-s-own-idea/slide-1.jpg",
+        "assets/media/carousel-rs009-founder-s-own-idea/slide-2.jpg",
+        "assets/media/carousel-rs009-founder-s-own-idea/slide-3.jpg",
+        "assets/media/carousel-rs009-founder-s-own-idea/slide-4.jpg",
+        "assets/media/carousel-rs009-founder-s-own-idea/slide-5.jpg",
+        "assets/media/carousel-rs009-founder-s-own-idea/slide-6.jpg",
+        "assets/media/carousel-rs009-founder-s-own-idea/slide-7.jpg"
+      ]
+    },
+    {
+      "category": "product-still",
+      "content_id": "RS-010",
+      "title": "Founder's own idea",
+      "caption": "Keep the counter clean.",
+      "completed_at": "2026-11-30T17:12:41+08:00",
+      "cleared_for_public": true,
+      "alt": "Founder's own idea",
+      "label": "Ruang Selesa studio work · AI-generated scene",
+      "type": "image",
+      "media": "assets/media/still-rs010-founder-s-own-idea.jpg"
     }
   ]
 }
