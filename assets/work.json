@@ -161,15 +161,15 @@
     {
       "category": "product-reel",
       "content_id": "RS-007",
-      "title": "Founder's own idea",
+      "title": "Steamer centre rod",
       "caption": "Lift the steamer easily without burning your hands.",
       "completed_at": "2026-11-30T09:12:51+00:00",
       "cleared_for_public": true,
-      "alt": "Founder's own idea",
+      "alt": "Steamer centre rod",
       "label": "Ruang Selesa studio work · AI presenter",
       "type": "video",
-      "media": "assets/media/product-rs007-founder-s-own-idea.mp4",
-      "poster": "assets/media/product-rs007-founder-s-own-idea-poster.jpg"
+      "media": "assets/media/product-rs007-steamer-centre-rod.mp4",
+      "poster": "assets/media/product-rs007-steamer-centre-rod-poster.jpg"
     },
     {
       "category": "slideshow",
@@ -187,34 +187,34 @@
     {
       "category": "carousel",
       "content_id": "RS-009",
-      "title": "Founder's own idea",
+      "title": "Wall dispenser: will it fit",
       "caption": "Measure your wall space before you buy.",
       "completed_at": "2026-11-30T16:58:55+08:00",
       "cleared_for_public": true,
-      "alt": "Founder's own idea",
+      "alt": "Wall dispenser: will it fit",
       "label": "Ruang Selesa studio work · AI-generated visuals",
       "type": "carousel",
       "slides": [
-        "assets/media/carousel-rs009-founder-s-own-idea/slide-1.jpg",
-        "assets/media/carousel-rs009-founder-s-own-idea/slide-2.jpg",
-        "assets/media/carousel-rs009-founder-s-own-idea/slide-3.jpg",
-        "assets/media/carousel-rs009-founder-s-own-idea/slide-4.jpg",
-        "assets/media/carousel-rs009-founder-s-own-idea/slide-5.jpg",
-        "assets/media/carousel-rs009-founder-s-own-idea/slide-6.jpg",
-        "assets/media/carousel-rs009-founder-s-own-idea/slide-7.jpg"
+        "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-1.jpg",
+        "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-2.jpg",
+        "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-3.jpg",
+        "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-4.jpg",
+        "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-5.jpg",
+        "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-6.jpg",
+        "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-7.jpg"
       ]
     },
     {
       "category": "product-still",
       "content_id": "RS-010",
-      "title": "Founder's own idea",
+      "title": "Spatula stand drip tray",
       "caption": "Keep the counter clean.",
       "completed_at": "2026-11-30T17:12:41+08:00",
       "cleared_for_public": true,
-      "alt": "Founder's own idea",
+      "alt": "Spatula stand drip tray",
       "label": "Ruang Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-rs010-founder-s-own-idea.jpg"
+      "media": "assets/media/still-rs010-spatula-stand-drip-tray.jpg"
     }
   ]
 }
