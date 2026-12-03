@@ -263,6 +263,19 @@
       "media": "assets/media/slideshow-gs003-lakeside-lunch-break.mp4",
       "poster": "assets/media/slideshow-gs003-lakeside-lunch-break-poster.jpg",
       "completed_at": "2026-12-03T15:19:34+08:00"
+    },
+    {
+      "category": "product-still",
+      "content_id": "GS-002",
+      "brand": "Gaya Selesa",
+      "title": "Afternoon on the stone street",
+      "caption": "Slow afternoon in a quiet street.",
+      "cleared_for_public": true,
+      "alt": "Still of Siti with a black top-handle bag on a stone street",
+      "label": "Gaya Selesa studio work · AI-generated scene",
+      "type": "image",
+      "media": "assets/media/still-gs002-afternoon-on-the-stone-street.jpg",
+      "completed_at": "2026-12-03T15:25:13+08:00"
     }
   ]
 }
