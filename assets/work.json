@@ -215,6 +215,54 @@
       "label": "Ruang Selesa studio work · AI-generated scene",
       "type": "image",
       "media": "assets/media/still-rs010-spatula-stand-drip-tray.jpg"
+    },
+    {
+      "category": "product-reel",
+      "content_id": "GS-001",
+      "brand": "Gaya Selesa",
+      "title": "Bright bag, calm coat",
+      "caption": "A small bag is all I need this morning.",
+      "cleared_for_public": true,
+      "alt": "Product reel of Siti with an orange crossbody bag and a cream coat",
+      "label": "Gaya Selesa studio work · AI presenter",
+      "type": "video",
+      "media": "assets/media/reel-gs001-bright-bag-calm-coat.mp4",
+      "poster": "assets/media/reel-gs001-bright-bag-calm-coat-poster.jpg",
+      "completed_at": "2026-12-03T15:42:00+08:00"
+    },
+    {
+      "category": "carousel",
+      "content_id": "GS-002",
+      "brand": "Gaya Selesa",
+      "title": "Afternoon on the stone street",
+      "caption": "Slow afternoon in a quiet street.",
+      "cleared_for_public": true,
+      "alt": "Photo series of Siti with a black top-handle bag on a stone street",
+      "label": "Gaya Selesa studio work · AI-generated visuals",
+      "type": "carousel",
+      "slides": [
+        "assets/media/carousel-gs002-afternoon-on-the-stone-street/slide-1.jpg",
+        "assets/media/carousel-gs002-afternoon-on-the-stone-street/slide-2.jpg",
+        "assets/media/carousel-gs002-afternoon-on-the-stone-street/slide-3.jpg",
+        "assets/media/carousel-gs002-afternoon-on-the-stone-street/slide-4.jpg",
+        "assets/media/carousel-gs002-afternoon-on-the-stone-street/slide-5.jpg",
+        "assets/media/carousel-gs002-afternoon-on-the-stone-street/slide-6.jpg"
+      ],
+      "completed_at": "2026-12-03T15:25:13+08:00"
+    },
+    {
+      "category": "slideshow",
+      "content_id": "GS-003",
+      "brand": "Gaya Selesa",
+      "title": "Lakeside lunch break",
+      "caption": "A lunch break by the lake, no rush.",
+      "cleared_for_public": true,
+      "alt": "Slideshow of Siti with a tote bag on a lakeside lunch break",
+      "label": "Gaya Selesa studio work · AI-generated visuals",
+      "type": "video",
+      "media": "assets/media/slideshow-gs003-lakeside-lunch-break.mp4",
+      "poster": "assets/media/slideshow-gs003-lakeside-lunch-break-poster.jpg",
+      "completed_at": "2026-12-03T15:19:34+08:00"
     }
   ]
 }
