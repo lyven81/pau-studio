@@ -450,6 +450,77 @@
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
       "media": "assets/media/still-gs010-gelato-on-the-arcade-street.jpg"
+    },
+    {
+      "category": "sharing-video",
+      "content_id": "RS-015",
+      "title": "One bottle, just for one spoon",
+      "caption": "Moving three bottles to find the chilli? Keep your everyday seasonings in one box.",
+      "completed_at": "2026-12-04T13:46:30+00:00",
+      "cleared_for_public": true,
+      "alt": "One bottle, just for one spoon",
+      "label": "Ruang Selesa studio work · AI presenter",
+      "type": "video",
+      "media": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon.mp4",
+      "poster": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon-poster.jpg"
+    },
+    {
+      "category": "product-reel",
+      "content_id": "RS-011",
+      "title": "Four pancakes at once",
+      "caption": "Making egg pancakes one by one? Try a four-hole pan for four at once.",
+      "completed_at": "2026-12-04T13:46:40+00:00",
+      "cleared_for_public": true,
+      "alt": "Four pancakes at once",
+      "label": "Ruang Selesa studio work · AI presenter",
+      "type": "video",
+      "media": "assets/media/product-rs011-four-pancakes-at-once.mp4",
+      "poster": "assets/media/product-rs011-four-pancakes-at-once-poster.jpg"
+    },
+    {
+      "category": "slideshow",
+      "content_id": "RS-013",
+      "title": "Pots and pans under the sink",
+      "caption": "Digging under the sink for one pan? A stretch rack fits round the pipes.",
+      "completed_at": "2026-12-04T13:46:45+00:00",
+      "cleared_for_public": true,
+      "alt": "Pots and pans under the sink",
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "type": "video",
+      "media": "assets/media/slideshow-rs013-pots-and-pans-under-the-sink.mp4",
+      "poster": "assets/media/slideshow-rs013-pots-and-pans-under-the-sink-poster.jpg"
+    },
+    {
+      "category": "carousel",
+      "content_id": "RS-014",
+      "title": "Eggs need a safe spot",
+      "caption": "Eggs knocking together in the tray? Keep them safe in a clear drawer egg box.",
+      "completed_at": "2026-12-04T13:46:51+00:00",
+      "cleared_for_public": true,
+      "alt": "Eggs need a safe spot",
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "type": "carousel",
+      "slides": [
+        "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-1.jpg",
+        "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-2.jpg",
+        "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-3.jpg",
+        "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-4.jpg",
+        "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-5.jpg",
+        "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-6.jpg",
+        "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-7.jpg"
+      ]
+    },
+    {
+      "category": "product-still",
+      "content_id": "RS-012",
+      "title": "Two sizes of food cover",
+      "caption": "Dinner ready before everyone sits down? Cover shared dishes big, a single bowl small.",
+      "completed_at": "2026-12-04T13:46:52+00:00",
+      "cleared_for_public": true,
+      "alt": "Two sizes of food cover",
+      "label": "Ruang Selesa studio work · AI-generated scene",
+      "type": "image",
+      "media": "assets/media/still-rs012-two-sizes-of-food-cover.jpg"
     }
   ]
 }
