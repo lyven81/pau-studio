@@ -521,6 +521,130 @@
       "label": "Ruang Selesa studio work · AI-generated scene",
       "type": "image",
       "media": "assets/media/still-rs012-two-sizes-of-food-cover.jpg"
+    },
+    {
+      "category": "sharing-video",
+      "content_id": "RS-016",
+      "title": "买米桶，先看这四点",
+      "caption": "买新米桶先看密封、材质、和大小",
+      "completed_at": "2026-12-05T04:22:35+00:00",
+      "cleared_for_public": true,
+      "alt": "买米桶，先看这四点",
+      "label": "Ruang Selesa studio work · AI presenter",
+      "type": "video",
+      "media": "assets/media/sharing-rs016-post.mp4",
+      "poster": "assets/media/sharing-rs016-post-poster.jpg"
+    },
+    {
+      "category": "product-reel",
+      "content_id": "RS-017",
+      "title": "Rice and a steamed dish in one small pot",
+      "caption": "一个人吃饭，不想煮一大锅？",
+      "completed_at": "2026-12-05T04:22:41+00:00",
+      "cleared_for_public": true,
+      "alt": "Rice and a steamed dish in one small pot",
+      "label": "Ruang Selesa studio work · AI presenter",
+      "type": "video",
+      "media": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot.mp4",
+      "poster": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot-poster.jpg"
+    },
+    {
+      "category": "product-reel",
+      "content_id": "RS-018",
+      "title": "Carry on with your chores until it whistles",
+      "caption": "烧水总要守在炉边？",
+      "completed_at": "2026-12-05T04:22:46+00:00",
+      "cleared_for_public": true,
+      "alt": "Carry on with your chores until it whistles",
+      "label": "Ruang Selesa studio work · AI presenter",
+      "type": "video",
+      "media": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist.mp4",
+      "poster": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist-poster.jpg"
+    },
+    {
+      "category": "slideshow",
+      "content_id": "RS-019",
+      "title": "Dishes piled by the sink, then three neat tiers",
+      "caption": "Washed dishes piling up by the sink? Try a three-tier rack to dry them.",
+      "completed_at": "2026-12-05T04:22:51+00:00",
+      "cleared_for_public": true,
+      "alt": "Dishes piled by the sink, then three neat tiers",
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "type": "video",
+      "media": "assets/media/slideshow-rs019-dishes-piled-by-the-sink-then-three-neat.mp4",
+      "poster": "assets/media/slideshow-rs019-dishes-piled-by-the-sink-then-three-neat-poster.jpg"
+    },
+    {
+      "category": "carousel",
+      "content_id": "RS-022",
+      "title": "Pack tomorrow's lunch in 5 steps",
+      "caption": "前一晚用双层饭盒装好午餐，早上就不用那么赶了",
+      "completed_at": "2026-12-05T04:22:57+00:00",
+      "cleared_for_public": true,
+      "alt": "Pack tomorrow's lunch in 5 steps",
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "type": "carousel",
+      "slides": [
+        "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-1.jpg",
+        "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-2.jpg",
+        "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-3.jpg",
+        "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-4.jpg",
+        "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-5.jpg",
+        "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-6.jpg",
+        "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-7.jpg"
+      ]
+    },
+    {
+      "category": "carousel",
+      "content_id": "RS-023",
+      "title": "5 kitchen problems, one fix",
+      "caption": "把饼干放进密封罐，让饼干保持酥脆更久。",
+      "completed_at": "2026-12-05T04:22:57+00:00",
+      "cleared_for_public": true,
+      "alt": "5 kitchen problems, one fix",
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "type": "carousel",
+      "slides": [
+        "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-1.jpg",
+        "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-2.jpg",
+        "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-3.jpg",
+        "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-4.jpg",
+        "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-5.jpg",
+        "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-6.jpg",
+        "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-7.jpg"
+      ]
+    },
+    {
+      "category": "carousel",
+      "content_id": "RS-024",
+      "title": "5 checks before buying an oil pourer",
+      "caption": "油瓶总是滴油？试试会自动关盖的油壶。",
+      "completed_at": "2026-12-05T04:22:58+00:00",
+      "cleared_for_public": true,
+      "alt": "5 checks before buying an oil pourer",
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "type": "carousel",
+      "slides": [
+        "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-1.jpg",
+        "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-2.jpg",
+        "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-3.jpg",
+        "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-4.jpg",
+        "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-5.jpg",
+        "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-6.jpg",
+        "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-7.jpg"
+      ]
+    },
+    {
+      "category": "product-still",
+      "content_id": "RS-025",
+      "title": "A soft reading corner in the study",
+      "caption": "躺在一张软软的圆地毯",
+      "completed_at": "2026-12-05T04:22:58+00:00",
+      "cleared_for_public": true,
+      "alt": "A soft reading corner in the study",
+      "label": "Ruang Selesa studio work · AI-generated scene",
+      "type": "image",
+      "media": "assets/media/still-rs025-a-soft-reading-corner-in-the-study.jpg"
     }
   ]
 }
