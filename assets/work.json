@@ -4,6 +4,7 @@
     "product-still",
     "carousel",
     "slideshow",
+    "product-skit",
     "product-reel",
     "sharing-video"
   ],
@@ -645,6 +646,18 @@
       "label": "Ruang Selesa studio work · AI-generated scene",
       "type": "image",
       "media": "assets/media/still-rs025-a-soft-reading-corner-in-the-study.jpg"
+    },
+    {
+      "category": "product-skit",
+      "title": "The crunch that stopped everything",
+      "caption": "One bite of crispy pisang goreng stops the whole street, and the neighbours line up at her gate with empty plates.",
+      "completed_at": "2026-12-06T11:30:00+08:00",
+      "cleared_for_public": true,
+      "type": "video",
+      "media": "assets/media/skit-pisang-goreng-abc-the-crunch-that-stopped-everything.mp4",
+      "poster": "assets/media/skit-pisang-goreng-abc-the-crunch-that-stopped-everything-poster.jpg",
+      "alt": "Comedy skit of a woman whose crunchy pisang goreng stops her neighbourhood",
+      "label": "Pau Studio skit for a made-up brand · AI-generated visuals"
     }
   ]
 }

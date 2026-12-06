@@ -6,7 +6,7 @@ Home (`index.html`), About, Services, Work and Contact.
 ## Showcase: updating a category
 
 Home and Work read one file, `assets/work.json`. In each category (`product-still`,
-`carousel`, `slideshow`, `product-reel`, `sharing-video`) the site shows the entry with the
+`carousel`, `slideshow`, `product-skit`, `product-reel`, `sharing-video`) the site shows the entry with the
 latest `completed_at` that has `"cleared_for_public": true`. Other categories are not affected.
 
 1. Put the web-ready media in `assets/media/` (images about 1080 px wide; videos 720 px wide,

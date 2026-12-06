@@ -3,7 +3,7 @@
 (function () {
   const NAMES = {
     'product-still': 'Product Still', 'carousel': 'Carousel', 'slideshow': 'Slideshow',
-    'product-reel': 'Product Reel', 'sharing-video': 'Sharing Video'
+    'product-reel': 'Product Reel', 'product-skit': 'Product Skit', 'sharing-video': 'Sharing Video'
   };
 
   function el(tag, attrs, text) {
