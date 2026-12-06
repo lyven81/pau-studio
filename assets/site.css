@@ -20,7 +20,7 @@ footer{color:var(--muted)}
 footer strong{color:var(--ink)}
 
 /* Showcase: Home grid and Work viewer */
-.latest{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:8px 0 22px}
+.latest{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 22px}
 .tile{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .tile img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--soft)}
 .tile span{display:block;padding:10px 12px;font-weight:700;font-size:.95rem}
