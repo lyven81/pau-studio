@@ -478,7 +478,8 @@
       "label": "Ruang Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/product-rs011-four-pancakes-at-once.mp4",
-      "poster": "assets/media/product-rs011-four-pancakes-at-once-poster.jpg"
+      "poster": "assets/media/product-rs011-four-pancakes-at-once-poster.jpg",
+      "thumb": "assets/media/product-rs011-four-pancakes-at-once-thumb.jpg"
     },
     {
       "category": "slideshow",
@@ -550,7 +551,8 @@
       "label": "Ruang Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot.mp4",
-      "poster": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot-poster.jpg"
+      "poster": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot-poster.jpg",
+      "thumb": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot-thumb.jpg"
     },
     {
       "category": "product-reel",
@@ -563,7 +565,8 @@
       "label": "Ruang Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist.mp4",
-      "poster": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist-poster.jpg"
+      "poster": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist-poster.jpg",
+      "thumb": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist-thumb.jpg"
     },
     {
       "category": "slideshow",

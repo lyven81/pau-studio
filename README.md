@@ -15,7 +15,7 @@ The hero, brand, About and contact photos are fixed files in `assets/img/` and d
    H.264 MP4 with `+faststart`, plus a poster JPG). Use only media cleared for public use.
 2. Add an entry to `items` in `assets/work.json`: `category`, `title`, `caption`,
    `completed_at` (ISO time with `+08:00`), `cleared_for_public`, `type` (`image`, `carousel`
-   or `video`), `media` or `slides`, `poster` for videos, `alt`, `label`, and optionally `thumb` (a picture for the work card only, e.g. a frame without subtitles; the video keeps its `poster`)
+   or `video`), `media` or `slides`, `poster` for videos, `alt`, `label`, and optionally `thumb` (a picture for the Work page cards only; service cards keep the full poster, e.g. a frame without subtitles; the video keeps its `poster`)
    (studio work, plus the AI presenter or AI-generated disclosure that applies).
    Keep older entries; they stay as the record.
 3. Preview locally: `python -m http.server 8000`, then open `http://127.0.0.1:8000/work.html`.

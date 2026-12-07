@@ -15,7 +15,8 @@
     if (text) e.textContent = text;
     return e;
   }
-  const thumb = it => src(it.thumb || (it.type === 'image' ? it.media : it.type === 'carousel' ? it.slides[0] : it.poster)); // optional card picture
+  const wide = it => src(it.type === 'image' ? it.media : it.type === 'carousel' ? it.slides[0] : it.poster); // full picture (service cards)
+  const thumb = it => (it.thumb ? src(it.thumb) : wide(it)); // work cards: optional close crop
   const brandOf = it => (it.label || '').split(' studio work')[0].split(' skit')[0];
 
   // Menu toggles (hamburger designs)
@@ -133,7 +134,7 @@
     });
     document.querySelectorAll('[data-thumb]').forEach(img => {
       const g = gs.find(([c]) => c === img.dataset.thumb); const n = Number(img.dataset.n || 0);
-      if (g) { const it = g[1][Math.min(n, g[1].length - 1)]; img.src = thumb(it); img.alt = it.alt || it.title; }
+      if (g) { const it = g[1][Math.min(n, g[1].length - 1)]; img.src = wide(it); img.alt = it.alt || it.title; }
     });
     document.querySelectorAll('[data-reel]').forEach(b => renderReel(b, gs));
     document.querySelectorAll('[data-work]').forEach(b => renderWork(b, gs));
