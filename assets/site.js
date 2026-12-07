@@ -15,7 +15,7 @@
     if (text) e.textContent = text;
     return e;
   }
-  const thumb = it => src(it.type === 'image' ? it.media : it.type === 'carousel' ? it.slides[0] : it.poster);
+  const thumb = it => src(it.thumb || (it.type === 'image' ? it.media : it.type === 'carousel' ? it.slides[0] : it.poster)); // optional card picture
   const brandOf = it => (it.label || '').split(' studio work')[0].split(' skit')[0];
 
   // Menu toggles (hamburger designs)

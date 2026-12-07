@@ -157,7 +157,8 @@
       "label": "Ruang Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu.mp4",
-      "poster": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu-poster.jpg"
+      "poster": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu-poster.jpg",
+      "thumb": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu-thumb.jpg"
     },
     {
       "category": "product-reel",
@@ -463,7 +464,8 @@
       "label": "Ruang Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon.mp4",
-      "poster": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon-poster.jpg"
+      "poster": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon-poster.jpg",
+      "thumb": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon-thumb.jpg"
     },
     {
       "category": "product-reel",
@@ -534,7 +536,8 @@
       "label": "Ruang Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/sharing-rs016-post.mp4",
-      "poster": "assets/media/sharing-rs016-post-poster.jpg"
+      "poster": "assets/media/sharing-rs016-post-poster.jpg",
+      "thumb": "assets/media/sharing-rs016-post-thumb.jpg"
     },
     {
       "category": "product-reel",
