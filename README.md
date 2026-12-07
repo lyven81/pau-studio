@@ -5,9 +5,11 @@ Home (`index.html`), About, Services, Work and Contact.
 
 ## Showcase: updating a category
 
-Home and Work read one file, `assets/work.json`. In each category (`product-still`,
-`carousel`, `slideshow`, `product-skit`, `product-reel`, `sharing-video`) the site shows the entry with the
-latest `completed_at` that has `"cleared_for_public": true`. Other categories are not affected.
+Home, Services and Work read one file, `assets/work.json`, through `assets/site.js`. In each category
+(`product-still`, `carousel`, `slideshow`, `product-reel`, `product-skit`, `sharing-video`) the site shows
+the 3 entries with the latest `completed_at` that have `"cleared_for_public": true` (`PER_FORMAT` in
+`assets/site.js`). A new entry replaces the oldest of the three; other categories are not affected.
+The hero, brand, About and contact photos are fixed files in `assets/img/` and do not change with work.json.
 
 1. Put the web-ready media in `assets/media/` (images about 1080 px wide; videos 720 px wide,
    H.264 MP4 with `+faststart`, plus a poster JPG). Use only media cleared for public use.
@@ -23,11 +25,17 @@ Paths are relative, so the site works under `https://lyven81.github.io/pau-studi
 
 ## Enquiry form
 
-`contact.html` posts through `assets/contact.js` to FormSubmit (AJAX mode). It sends the visible
+The forms on `index.html` (`data-source="home"`) and `contact.html` (`data-source="contact"`) post through `assets/contact.js` to FormSubmit (AJAX mode). It sends the visible
 fields plus `source_page`, `campaign` (from `?campaign=` in the URL), `brand=pau-studio` and a
 `submission_id` that is reused if the visitor retries. Success shows only when FormSubmit replies
 `"success":"true"`. FormSubmit emails each enquiry to the studio inbox; the private tracker on the
 founder's laptop imports them. A landing page reuses the same form and sets its own
 `data-source` on the `<form>` tag.
+
+## Layout
+
+Styles are in `assets/style.css` and the page script in `assets/site.js`. The pages are generated from
+the design trial (design B) by `design-trials/build.py` and `design-trials/go_live.py`, which are kept
+on the founder's laptop and not published.
 
 No keys, tracker files or lead records belong in this repository.
