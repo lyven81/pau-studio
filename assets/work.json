@@ -772,7 +772,8 @@
       "label": "Gaya Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/reel-gs015-slides-on-the-seaside-deck.mp4",
-      "poster": "assets/media/reel-gs015-slides-on-the-seaside-deck-poster.jpg"
+      "poster": "assets/media/reel-gs015-slides-on-the-seaside-deck-poster.jpg",
+      "thumb": "assets/media/reel-gs015-slides-on-the-seaside-deck-thumb.jpg"
     },
     {
       "content_id": "GS-016",
@@ -866,7 +867,8 @@
       "label": "Gaya Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/reel-gs019-strappy-sandals-on-the-terrace.mp4",
-      "poster": "assets/media/reel-gs019-strappy-sandals-on-the-terrace-poster.jpg"
+      "poster": "assets/media/reel-gs019-strappy-sandals-on-the-terrace-poster.jpg",
+      "thumb": "assets/media/reel-gs019-strappy-sandals-on-the-terrace-thumb.jpg"
     },
     {
       "content_id": "GS-020",
