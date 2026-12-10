@@ -4,9 +4,9 @@
   const BASE = document.documentElement.dataset.base || '../../';
   const NAMES = {
     'product-still': 'Product Still', 'carousel': 'Carousel', 'slideshow': 'Slideshow',
-    'product-skit': 'Product Skit', 'product-reel': 'Product Reel', 'sharing-video': 'Sharing Video', 'story-skit': 'Story Skit'
+    'product-skit': 'Product Skit', 'product-reel': 'Product Reel', 'sharing-video': 'Sharing Video', 'story-skit': 'Story Skit', 'influencer-content': 'Influencer Content'
   };
-  const ORDER = ['product-still', 'carousel', 'slideshow', 'product-reel', 'product-skit', 'sharing-video', 'story-skit'];
+  const ORDER = ['product-still', 'carousel', 'slideshow', 'product-reel', 'product-skit', 'sharing-video', 'story-skit', 'influencer-content'];
   const src = p => (p ? BASE + p : '');
 
   function el(tag, attrs, text) {
@@ -15,8 +15,9 @@
     if (text) e.textContent = text;
     return e;
   }
-  const wide = it => src(it.type === 'image' ? it.media : it.type === 'carousel' ? it.slides[0] : it.poster); // full picture (service cards)
-  const thumb = it => (it.thumb ? src(it.thumb) : wide(it)); // work cards: optional close crop
+  const full = it => src(it.type === 'image' ? it.media : it.type === 'carousel' ? it.slides[0] : it.poster); // the post's own picture
+  const wide = it => (it.card ? src(it.card) : full(it)); // service cards: presenter picture chosen by service_card.py
+  const thumb = it => (it.thumb ? src(it.thumb) : full(it)); // work cards: optional close crop
   const brandOf = it => (it.label || '').split(' studio work')[0].split(' skit')[0];
 
   // Menu toggles (hamburger designs)
@@ -44,6 +45,7 @@
     const a = el('a', { class: cls || 'work-card', href: 'work.html#' + it.category });
     const fig = el('span', { class: 'work-card-media' });
     const img = el('img', { src: thumb(it), alt: it.alt || it.title, loading: 'lazy' });
+    if (it.focus_pick) img.style.objectPosition = it.focus_pick;
     fig.append(img, el('span', { class: 'work-tag' }, NAMES[it.category]));
     const txt = el('span', { class: 'work-card-text' });
     txt.append(el('strong', {}, it.title), el('small', {}, brandOf(it)));
@@ -90,7 +92,8 @@
       cards.replaceChildren();
       list.forEach(it => {
         const b = el('button', { class: 'pick', type: 'button' });
-        b.append(el('img', { src: thumb(it), alt: it.alt || it.title, loading: 'lazy' }), el('span', {}, it.title));
+        const im = el('img', { src: thumb(it), alt: it.alt || it.title, loading: 'lazy' }); if (it.focus_pick) im.style.objectPosition = it.focus_pick;
+        b.append(im, el('span', {}, it.title));
         b.onclick = () => { show(it); viewer.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
         cards.appendChild(b);
       });
@@ -134,7 +137,7 @@
     });
     document.querySelectorAll('[data-thumb]').forEach(img => {
       const g = gs.find(([c]) => c === img.dataset.thumb); const n = Number(img.dataset.n || 0);
-      if (g) { const it = g[1][Math.min(n, g[1].length - 1)]; img.src = wide(it); img.alt = it.alt || it.title; }
+      if (g) { const it = g[1][Math.min(n, g[1].length - 1)]; img.src = wide(it); img.alt = it.alt || it.title; if (it.focus_card) img.style.objectPosition = it.focus_card; }
     });
     // Arrow version: formats A to Z, three in view (one on phones); the arrows move one format at a time, wrapping round
     document.querySelectorAll('[data-svc-page]').forEach(grid => {

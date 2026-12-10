@@ -7,7 +7,8 @@
     "product-skit",
     "product-reel",
     "sharing-video",
-    "story-skit"
+    "story-skit",
+    "influencer-content"
   ],
   "items": [
     {
@@ -19,7 +20,9 @@
       "type": "image",
       "media": "assets/media/still-p443-table-lamp.jpg",
       "alt": "Elaine beside a bedside table with a warm table lamp",
-      "label": "Ruang Selesa studio work · AI presenter and AI-generated scene"
+      "label": "Ruang Selesa studio work · AI presenter and AI-generated scene",
+      "focus_card": "50% 1%",
+      "card_checked": true
     },
     {
       "category": "carousel",
@@ -38,7 +41,8 @@
         "assets/media/carousel-c1-p119/slide-7.jpg"
       ],
       "alt": "Carousel slides about choosing a slim storage rack",
-      "label": "Ruang Selesa studio work · AI-generated visuals"
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "card_checked": true
     },
     {
       "category": "slideshow",
@@ -50,7 +54,8 @@
       "media": "assets/media/slideshow-p119-storage-rack.mp4",
       "poster": "assets/media/slideshow-p119-storage-rack-poster.jpg",
       "alt": "Slideshow video of a slim storage rack in a home",
-      "label": "Ruang Selesa studio work · AI-generated visuals"
+      "label": "Ruang Selesa studio work · AI-generated visuals",
+      "card_checked": true
     },
     {
       "category": "product-reel",
@@ -62,7 +67,10 @@
       "media": "assets/media/reel-r1b-p238-foldable-kettle.mp4",
       "poster": "assets/media/reel-r1b-p238-foldable-kettle-poster.jpg",
       "alt": "Product reel of Elaine presenting a foldable kettle",
-      "label": "Ruang Selesa studio work · AI presenter"
+      "label": "Ruang Selesa studio work · AI presenter",
+      "focus_card": "50% 25%",
+      "focus_pick": "50% 36%",
+      "card_checked": true
     },
     {
       "category": "sharing-video",
@@ -74,7 +82,10 @@
       "media": "assets/media/sharing-make-home-feel-comfortable.mp4",
       "poster": "assets/media/sharing-make-home-feel-comfortable-poster.jpg",
       "alt": "Elaine talking to camera in her living room",
-      "label": "Ruang Selesa studio work · AI presenter"
+      "label": "Ruang Selesa studio work · AI presenter",
+      "focus_card": "50% 19%",
+      "focus_pick": "50% 24%",
+      "card_checked": true
     },
     {
       "category": "sharing-video",
@@ -87,7 +98,10 @@
       "poster": "assets/media/sharing-rs001-warm-light-poster.jpg",
       "alt": "Elaine talking to camera in her living room beside a warm table lamp",
       "label": "Ruang Selesa studio work · AI presenter",
-      "content_id": "RS-001"
+      "content_id": "RS-001",
+      "focus_card": "50% 1%",
+      "focus_pick": "50% 0%",
+      "card_checked": true
     },
     {
       "category": "product-reel",
@@ -100,7 +114,8 @@
       "poster": "assets/media/reel-rs002-p274-garlic-chopper-poster.jpg",
       "alt": "Product reel of Elaine using an electric garlic chopper in her kitchen",
       "label": "Ruang Selesa studio work · AI presenter",
-      "content_id": "RS-002"
+      "content_id": "RS-002",
+      "card_checked": true
     },
     {
       "category": "slideshow",
@@ -113,7 +128,8 @@
       "poster": "assets/media/slideshow-rs003-p087-corner-pole-shelf-poster.jpg",
       "alt": "Slideshow video of a corner pole shelf in a small bathroom",
       "label": "Ruang Selesa studio work · AI-generated visuals",
-      "content_id": "RS-003"
+      "content_id": "RS-003",
+      "card_checked": true
     },
     {
       "category": "carousel",
@@ -133,7 +149,8 @@
       ],
       "alt": "Carousel slides about choosing a rice dispenser",
       "label": "Ruang Selesa studio work · AI-generated visuals",
-      "content_id": "RS-004"
+      "content_id": "RS-004",
+      "card_checked": true
     },
     {
       "category": "product-still",
@@ -145,7 +162,9 @@
       "media": "assets/media/still-rs005-p352-bean-bag.jpg",
       "alt": "Elaine relaxing on a brown bean bag in a balcony corner",
       "label": "Ruang Selesa studio work · AI presenter and AI-generated scene",
-      "content_id": "RS-005"
+      "content_id": "RS-005",
+      "focus_card": "50% 100%",
+      "card_checked": true
     },
     {
       "category": "sharing-video",
@@ -159,7 +178,9 @@
       "type": "video",
       "media": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu.mp4",
       "poster": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu-poster.jpg",
-      "thumb": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu-thumb.jpg"
+      "thumb": "assets/media/sharing-rs006-kuali-leper-tengok-tapaknya-dulu-thumb.jpg",
+      "focus_card": "50% 23%",
+      "card_checked": true
     },
     {
       "category": "product-reel",
@@ -172,7 +193,8 @@
       "label": "Ruang Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/product-rs007-steamer-centre-rod.mp4",
-      "poster": "assets/media/product-rs007-steamer-centre-rod-poster.jpg"
+      "poster": "assets/media/product-rs007-steamer-centre-rod-poster.jpg",
+      "card_checked": true
     },
     {
       "category": "slideshow",
@@ -185,7 +207,8 @@
       "label": "Ruang Selesa studio work · AI-generated visuals",
       "type": "video",
       "media": "assets/media/slideshow-rs008-the-gap-beside-the-fridge.mp4",
-      "poster": "assets/media/slideshow-rs008-the-gap-beside-the-fridge-poster.jpg"
+      "poster": "assets/media/slideshow-rs008-the-gap-beside-the-fridge-poster.jpg",
+      "card_checked": true
     },
     {
       "category": "carousel",
@@ -205,7 +228,8 @@
         "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-5.jpg",
         "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-6.jpg",
         "assets/media/carousel-rs009-wall-dispenser-will-it-fit/slide-7.jpg"
-      ]
+      ],
+      "card_checked": true
     },
     {
       "category": "product-still",
@@ -217,7 +241,8 @@
       "alt": "Spatula stand drip tray",
       "label": "Ruang Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-rs010-spatula-stand-drip-tray.jpg"
+      "media": "assets/media/still-rs010-spatula-stand-drip-tray.jpg",
+      "card_checked": true
     },
     {
       "category": "product-reel",
@@ -231,7 +256,10 @@
       "type": "video",
       "media": "assets/media/reel-gs001-bright-bag-calm-coat.mp4",
       "poster": "assets/media/reel-gs001-bright-bag-calm-coat-poster.jpg",
-      "completed_at": "2026-12-03T15:42:00+08:00"
+      "completed_at": "2026-12-03T15:42:00+08:00",
+      "focus_card": "50% 1%",
+      "focus_pick": "50% 0%",
+      "card_checked": true
     },
     {
       "category": "carousel",
@@ -251,7 +279,10 @@
         "assets/media/carousel-gs002-afternoon-on-the-stone-street/slide-5.jpg",
         "assets/media/carousel-gs002-afternoon-on-the-stone-street/slide-6.jpg"
       ],
-      "completed_at": "2026-12-03T15:25:13+08:00"
+      "completed_at": "2026-12-03T15:25:13+08:00",
+      "focus_card": "50% 29%",
+      "focus_pick": "50% 45%",
+      "card_checked": true
     },
     {
       "category": "slideshow",
@@ -265,7 +296,10 @@
       "type": "video",
       "media": "assets/media/slideshow-gs003-lakeside-lunch-break.mp4",
       "poster": "assets/media/slideshow-gs003-lakeside-lunch-break-poster.jpg",
-      "completed_at": "2026-12-03T15:19:34+08:00"
+      "completed_at": "2026-12-03T15:19:34+08:00",
+      "focus_card": "50% 38%",
+      "focus_pick": "50% 65%",
+      "card_checked": true
     },
     {
       "category": "product-still",
@@ -278,7 +312,10 @@
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
       "media": "assets/media/still-gs002-afternoon-on-the-stone-street.jpg",
-      "completed_at": "2026-12-03T15:25:13+08:00"
+      "completed_at": "2026-12-03T15:25:13+08:00",
+      "focus_card": "50% 43%",
+      "focus_pick": "50% 75%",
+      "card_checked": true
     },
     {
       "content_id": "GS-004",
@@ -298,7 +335,10 @@
         "assets/media/carousel-gs004-lunch-break-at-the-terrace-cafe/slide-4.jpg",
         "assets/media/carousel-gs004-lunch-break-at-the-terrace-cafe/slide-5.jpg",
         "assets/media/carousel-gs004-lunch-break-at-the-terrace-cafe/slide-6.jpg"
-      ]
+      ],
+      "focus_card": "50% 44%",
+      "focus_pick": "50% 78%",
+      "card_checked": true
     },
     {
       "content_id": "GS-004",
@@ -311,7 +351,10 @@
       "alt": "Still of Sophie with chocolate brown leather top-handle bag with a short rounded handle",
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-gs004-lunch-break-at-the-terrace-cafe.jpg"
+      "media": "assets/media/still-gs004-lunch-break-at-the-terrace-cafe.jpg",
+      "card": "assets/media/carousel-gs004-lunch-break-at-the-terrace-cafe/slide-4.jpg",
+      "focus_card": "50% 33%",
+      "card_checked": true
     },
     {
       "content_id": "GS-005",
@@ -325,7 +368,10 @@
       "label": "Gaya Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/reel-gs005-one-tote-for-the-whole-day.mp4",
-      "poster": "assets/media/reel-gs005-one-tote-for-the-whole-day-poster.jpg"
+      "poster": "assets/media/reel-gs005-one-tote-for-the-whole-day-poster.jpg",
+      "focus_card": "50% 11%",
+      "focus_pick": "50% 5%",
+      "card_checked": true
     },
     {
       "content_id": "GS-006",
@@ -345,7 +391,10 @@
         "assets/media/carousel-gs006-an-evening-at-the-bookshop/slide-4.jpg",
         "assets/media/carousel-gs006-an-evening-at-the-bookshop/slide-5.jpg",
         "assets/media/carousel-gs006-an-evening-at-the-bookshop/slide-6.jpg"
-      ]
+      ],
+      "focus_card": "50% 28%",
+      "focus_pick": "50% 43%",
+      "card_checked": true
     },
     {
       "content_id": "GS-006",
@@ -358,7 +407,10 @@
       "alt": "Still of Sophie with forest green smooth leather tote",
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-gs006-an-evening-at-the-bookshop.jpg"
+      "media": "assets/media/still-gs006-an-evening-at-the-bookshop.jpg",
+      "focus_card": "50% 24%",
+      "focus_pick": "50% 35%",
+      "card_checked": true
     },
     {
       "content_id": "GS-007",
@@ -372,7 +424,10 @@
       "label": "Gaya Selesa studio work · AI-generated visuals",
       "type": "video",
       "media": "assets/media/slideshow-gs007-morning-on-the-way-to-work.mp4",
-      "poster": "assets/media/slideshow-gs007-morning-on-the-way-to-work-poster.jpg"
+      "poster": "assets/media/slideshow-gs007-morning-on-the-way-to-work-poster.jpg",
+      "focus_card": "50% 35%",
+      "focus_pick": "50% 58%",
+      "card_checked": true
     },
     {
       "content_id": "GS-008",
@@ -392,7 +447,10 @@
         "assets/media/carousel-gs008-golden-hour-on-the-old-street/slide-4.jpg",
         "assets/media/carousel-gs008-golden-hour-on-the-old-street/slide-5.jpg",
         "assets/media/carousel-gs008-golden-hour-on-the-old-street/slide-6.jpg"
-      ]
+      ],
+      "focus_card": "50% 27%",
+      "focus_pick": "50% 42%",
+      "card_checked": true
     },
     {
       "content_id": "GS-008",
@@ -405,7 +463,10 @@
       "alt": "Still of Sophie with natural woven straw tote with leather handles",
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-gs008-golden-hour-on-the-old-street.jpg"
+      "media": "assets/media/still-gs008-golden-hour-on-the-old-street.jpg",
+      "focus_card": "50% 33%",
+      "focus_pick": "50% 55%",
+      "card_checked": true
     },
     {
       "content_id": "GS-009",
@@ -419,7 +480,10 @@
       "label": "Gaya Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/reel-gs009-pink-and-polka-dots.mp4",
-      "poster": "assets/media/reel-gs009-pink-and-polka-dots-poster.jpg"
+      "poster": "assets/media/reel-gs009-pink-and-polka-dots-poster.jpg",
+      "focus_card": "50% 1%",
+      "focus_pick": "50% 0%",
+      "card_checked": true
     },
     {
       "content_id": "GS-010",
@@ -439,7 +503,10 @@
         "assets/media/carousel-gs010-gelato-on-the-arcade-street/slide-4.jpg",
         "assets/media/carousel-gs010-gelato-on-the-arcade-street/slide-5.jpg",
         "assets/media/carousel-gs010-gelato-on-the-arcade-street/slide-6.jpg"
-      ]
+      ],
+      "focus_card": "50% 32%",
+      "focus_pick": "50% 53%",
+      "card_checked": true
     },
     {
       "content_id": "GS-010",
@@ -452,7 +519,10 @@
       "alt": "Still of Sophie with tan leather top-handle bag with a slim shoulder strap",
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-gs010-gelato-on-the-arcade-street.jpg"
+      "media": "assets/media/still-gs010-gelato-on-the-arcade-street.jpg",
+      "card": "assets/media/carousel-gs010-gelato-on-the-arcade-street/slide-5.jpg",
+      "focus_card": "50% 41%",
+      "card_checked": true
     },
     {
       "category": "sharing-video",
@@ -466,7 +536,9 @@
       "type": "video",
       "media": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon.mp4",
       "poster": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon-poster.jpg",
-      "thumb": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon-thumb.jpg"
+      "thumb": "assets/media/sharing-rs015-one-bottle-just-for-one-spoon-thumb.jpg",
+      "focus_card": "50% 5%",
+      "card_checked": true
     },
     {
       "category": "product-reel",
@@ -480,7 +552,9 @@
       "type": "video",
       "media": "assets/media/product-rs011-four-pancakes-at-once.mp4",
       "poster": "assets/media/product-rs011-four-pancakes-at-once-poster.jpg",
-      "thumb": "assets/media/product-rs011-four-pancakes-at-once-thumb.jpg"
+      "thumb": "assets/media/product-rs011-four-pancakes-at-once-thumb.jpg",
+      "focus_card": "50% 0%",
+      "card_checked": true
     },
     {
       "category": "slideshow",
@@ -493,7 +567,8 @@
       "label": "Ruang Selesa studio work · AI-generated visuals",
       "type": "video",
       "media": "assets/media/slideshow-rs013-pots-and-pans-under-the-sink.mp4",
-      "poster": "assets/media/slideshow-rs013-pots-and-pans-under-the-sink-poster.jpg"
+      "poster": "assets/media/slideshow-rs013-pots-and-pans-under-the-sink-poster.jpg",
+      "card_checked": true
     },
     {
       "category": "carousel",
@@ -513,7 +588,8 @@
         "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-5.jpg",
         "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-6.jpg",
         "assets/media/carousel-rs014-eggs-need-a-safe-spot/slide-7.jpg"
-      ]
+      ],
+      "card_checked": true
     },
     {
       "category": "product-still",
@@ -525,7 +601,8 @@
       "alt": "Two sizes of food cover",
       "label": "Ruang Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-rs012-two-sizes-of-food-cover.jpg"
+      "media": "assets/media/still-rs012-two-sizes-of-food-cover.jpg",
+      "card_checked": true
     },
     {
       "category": "sharing-video",
@@ -539,7 +616,9 @@
       "type": "video",
       "media": "assets/media/sharing-rs016-post.mp4",
       "poster": "assets/media/sharing-rs016-post-poster.jpg",
-      "thumb": "assets/media/sharing-rs016-post-thumb.jpg"
+      "thumb": "assets/media/sharing-rs016-post-thumb.jpg",
+      "focus_card": "50% 27%",
+      "card_checked": true
     },
     {
       "category": "product-reel",
@@ -553,7 +632,9 @@
       "type": "video",
       "media": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot.mp4",
       "poster": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot-poster.jpg",
-      "thumb": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot-thumb.jpg"
+      "thumb": "assets/media/product-rs017-rice-and-a-steamed-dish-in-one-small-pot-thumb.jpg",
+      "focus_card": "50% 25%",
+      "card_checked": true
     },
     {
       "category": "product-reel",
@@ -567,7 +648,9 @@
       "type": "video",
       "media": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist.mp4",
       "poster": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist-poster.jpg",
-      "thumb": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist-thumb.jpg"
+      "thumb": "assets/media/product-rs018-carry-on-with-your-chores-until-it-whist-thumb.jpg",
+      "focus_card": "50% 32%",
+      "card_checked": true
     },
     {
       "category": "slideshow",
@@ -580,7 +663,8 @@
       "label": "Ruang Selesa studio work · AI-generated visuals",
       "type": "video",
       "media": "assets/media/slideshow-rs019-dishes-piled-by-the-sink-then-three-neat.mp4",
-      "poster": "assets/media/slideshow-rs019-dishes-piled-by-the-sink-then-three-neat-poster.jpg"
+      "poster": "assets/media/slideshow-rs019-dishes-piled-by-the-sink-then-three-neat-poster.jpg",
+      "card_checked": true
     },
     {
       "category": "carousel",
@@ -600,7 +684,8 @@
         "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-5.jpg",
         "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-6.jpg",
         "assets/media/carousel-rs022-pack-tomorrow-s-lunch-in-5-steps/slide-7.jpg"
-      ]
+      ],
+      "card_checked": true
     },
     {
       "category": "carousel",
@@ -620,7 +705,8 @@
         "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-5.jpg",
         "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-6.jpg",
         "assets/media/carousel-rs023-5-kitchen-problems-one-fix/slide-7.jpg"
-      ]
+      ],
+      "card_checked": true
     },
     {
       "category": "carousel",
@@ -640,7 +726,8 @@
         "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-5.jpg",
         "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-6.jpg",
         "assets/media/carousel-rs024-5-checks-before-buying-an-oil-pourer/slide-7.jpg"
-      ]
+      ],
+      "card_checked": true
     },
     {
       "category": "product-still",
@@ -652,7 +739,9 @@
       "alt": "A soft reading corner in the study",
       "label": "Ruang Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-rs025-a-soft-reading-corner-in-the-study.jpg"
+      "media": "assets/media/still-rs025-a-soft-reading-corner-in-the-study.jpg",
+      "focus_card": "50% 49%",
+      "card_checked": true
     },
     {
       "category": "product-skit",
@@ -664,7 +753,10 @@
       "media": "assets/media/skit-pisang-goreng-abc-the-crunch-that-stopped-everything.mp4",
       "poster": "assets/media/skit-pisang-goreng-abc-the-crunch-that-stopped-everything-poster.jpg",
       "alt": "Comedy skit of a woman whose crunchy pisang goreng stops her neighbourhood",
-      "label": "Pau Studio skit for a made-up brand · AI-generated visuals"
+      "label": "Pau Studio skit for a made-up brand · AI-generated visuals",
+      "focus_card": "50% 39%",
+      "focus_pick": "50% 67%",
+      "card_checked": true
     },
     {
       "content_id": "GS-011",
@@ -679,7 +771,9 @@
       "type": "video",
       "media": "assets/media/reel-gs011-loafers-in-the-bookshop.mp4",
       "poster": "assets/media/reel-gs011-loafers-in-the-bookshop-poster.jpg",
-      "thumb": "assets/media/reel-gs011-loafers-in-the-bookshop-thumb.jpg"
+      "thumb": "assets/media/reel-gs011-loafers-in-the-bookshop-thumb.jpg",
+      "focus_card": "50% 44%",
+      "card_checked": true
     },
     {
       "content_id": "GS-012",
@@ -699,7 +793,10 @@
         "assets/media/carousel-gs012-saturday-at-the-park-steps/slide-4.jpg",
         "assets/media/carousel-gs012-saturday-at-the-park-steps/slide-5.jpg",
         "assets/media/carousel-gs012-saturday-at-the-park-steps/slide-6.jpg"
-      ]
+      ],
+      "focus_card": "50% 28%",
+      "focus_pick": "50% 44%",
+      "card_checked": true
     },
     {
       "content_id": "GS-012",
@@ -712,7 +809,10 @@
       "alt": "Still of Sophie with cognac leather chelsea ankle boots",
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-gs012-saturday-at-the-park-steps.jpg"
+      "media": "assets/media/still-gs012-saturday-at-the-park-steps.jpg",
+      "card": "assets/media/carousel-gs012-saturday-at-the-park-steps/slide-4.jpg",
+      "focus_card": "50% 25%",
+      "card_checked": true
     },
     {
       "content_id": "GS-013",
@@ -726,7 +826,11 @@
       "label": "Gaya Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/sharing-gs013-4-things-to-check-before-buying-burgundy.mp4",
-      "poster": "assets/media/sharing-gs013-4-things-to-check-before-buying-burgundy-poster.jpg"
+      "poster": "assets/media/sharing-gs013-4-things-to-check-before-buying-burgundy-poster.jpg",
+      "card_checked": true,
+      "card": "assets/media/sharing-gs013-4-things-to-check-before-buying-burgundy-card.jpg",
+      "focus_card": "50% 10%",
+      "focus_pick": "50% 25%"
     },
     {
       "content_id": "GS-014",
@@ -746,7 +850,10 @@
         "assets/media/carousel-gs014-lunch-break-on-the-office-steps/slide-4.jpg",
         "assets/media/carousel-gs014-lunch-break-on-the-office-steps/slide-5.jpg",
         "assets/media/carousel-gs014-lunch-break-on-the-office-steps/slide-6.jpg"
-      ]
+      ],
+      "focus_card": "50% 32%",
+      "focus_pick": "50% 51%",
+      "card_checked": true
     },
     {
       "content_id": "GS-014",
@@ -759,7 +866,10 @@
       "alt": "Still of Sophie with white canvas low-top sneakers",
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-gs014-lunch-break-on-the-office-steps.jpg"
+      "media": "assets/media/still-gs014-lunch-break-on-the-office-steps.jpg",
+      "card": "assets/media/carousel-gs014-lunch-break-on-the-office-steps/slide-4.jpg",
+      "focus_card": "50% 34%",
+      "card_checked": true
     },
     {
       "content_id": "GS-015",
@@ -774,7 +884,9 @@
       "type": "video",
       "media": "assets/media/reel-gs015-slides-on-the-seaside-deck.mp4",
       "poster": "assets/media/reel-gs015-slides-on-the-seaside-deck-poster.jpg",
-      "thumb": "assets/media/reel-gs015-slides-on-the-seaside-deck-thumb.jpg"
+      "thumb": "assets/media/reel-gs015-slides-on-the-seaside-deck-thumb.jpg",
+      "focus_card": "50% 12%",
+      "card_checked": true
     },
     {
       "content_id": "GS-016",
@@ -794,7 +906,10 @@
         "assets/media/carousel-gs016-espadrilles-in-the-studio/slide-4.jpg",
         "assets/media/carousel-gs016-espadrilles-in-the-studio/slide-5.jpg",
         "assets/media/carousel-gs016-espadrilles-in-the-studio/slide-6.jpg"
-      ]
+      ],
+      "focus_card": "50% 13%",
+      "focus_pick": "50% 11%",
+      "card_checked": true
     },
     {
       "content_id": "GS-016",
@@ -807,7 +922,10 @@
       "alt": "Still of Sophie with natural raffia espadrille flats",
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-gs016-espadrilles-in-the-studio.jpg"
+      "media": "assets/media/still-gs016-espadrilles-in-the-studio.jpg",
+      "card": "assets/media/carousel-gs016-espadrilles-in-the-studio/slide-2.jpg",
+      "focus_card": "50% 7%",
+      "card_checked": true
     },
     {
       "content_id": "GS-017",
@@ -821,7 +939,10 @@
       "label": "Gaya Selesa studio work · AI presenter",
       "type": "video",
       "media": "assets/media/skit-gs017-after-the-rain.mp4",
-      "poster": "assets/media/skit-gs017-after-the-rain-poster.jpg"
+      "poster": "assets/media/skit-gs017-after-the-rain-poster.jpg",
+      "card": "assets/media/skit-gs017-after-the-rain-card.jpg",
+      "focus_card": "50% 19%",
+      "card_checked": true
     },
     {
       "content_id": "GS-018",
@@ -841,7 +962,10 @@
         "assets/media/carousel-gs018-morning-walk-by-the-river/slide-4.jpg",
         "assets/media/carousel-gs018-morning-walk-by-the-river/slide-5.jpg",
         "assets/media/carousel-gs018-morning-walk-by-the-river/slide-6.jpg"
-      ]
+      ],
+      "focus_card": "50% 26%",
+      "focus_pick": "50% 40%",
+      "card_checked": true
     },
     {
       "content_id": "GS-018",
@@ -854,7 +978,10 @@
       "alt": "Still of Sophie with cream leather minimal sneakers",
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-gs018-morning-walk-by-the-river.jpg"
+      "media": "assets/media/still-gs018-morning-walk-by-the-river.jpg",
+      "card": "assets/media/carousel-gs018-morning-walk-by-the-river/slide-4.jpg",
+      "focus_card": "50% 36%",
+      "card_checked": true
     },
     {
       "content_id": "GS-019",
@@ -869,7 +996,9 @@
       "type": "video",
       "media": "assets/media/reel-gs019-strappy-sandals-on-the-terrace.mp4",
       "poster": "assets/media/reel-gs019-strappy-sandals-on-the-terrace-poster.jpg",
-      "thumb": "assets/media/reel-gs019-strappy-sandals-on-the-terrace-thumb.jpg"
+      "thumb": "assets/media/reel-gs019-strappy-sandals-on-the-terrace-thumb.jpg",
+      "focus_card": "50% 25%",
+      "card_checked": true
     },
     {
       "content_id": "GS-020",
@@ -888,7 +1017,10 @@
         "assets/media/carousel-gs020-early-walk-before-the-city-wakes/slide-3.jpg",
         "assets/media/carousel-gs020-early-walk-before-the-city-wakes/slide-4.jpg",
         "assets/media/carousel-gs020-early-walk-before-the-city-wakes/slide-5.jpg"
-      ]
+      ],
+      "focus_card": "50% 21%",
+      "focus_pick": "50% 28%",
+      "card_checked": true
     },
     {
       "content_id": "GS-020",
@@ -901,7 +1033,10 @@
       "alt": "Still of Sophie with chunky white and grey running sneakers",
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
-      "media": "assets/media/still-gs020-early-walk-before-the-city-wakes.jpg"
+      "media": "assets/media/still-gs020-early-walk-before-the-city-wakes.jpg",
+      "focus_card": "50% 30%",
+      "focus_pick": "50% 48%",
+      "card_checked": true
     },
     {
       "content_id": "WH-001",
@@ -915,7 +1050,10 @@
       "label": "Warm Heart studio work · AI-generated story",
       "type": "video",
       "media": "assets/media/story-wh001-a-little-gesture-of-kindness.mp4",
-      "poster": "assets/media/story-wh001-a-little-gesture-of-kindness-poster.jpg"
+      "poster": "assets/media/story-wh001-a-little-gesture-of-kindness-poster.jpg",
+      "focus_card": "50% 31%",
+      "focus_pick": "50% 51%",
+      "card_checked": true
     },
     {
       "content_id": "WH-002",
@@ -929,7 +1067,10 @@
       "label": "Warm Heart studio work · AI-generated story",
       "type": "video",
       "media": "assets/media/story-wh002-just-a-moment.mp4",
-      "poster": "assets/media/story-wh002-just-a-moment-poster.jpg"
+      "poster": "assets/media/story-wh002-just-a-moment-poster.jpg",
+      "card": "assets/media/story-wh002-just-a-moment-card.jpg",
+      "focus_card": "50% 17%",
+      "card_checked": true
     },
     {
       "content_id": "WH-003",
@@ -943,7 +1084,73 @@
       "label": "Warm Heart studio work · AI-generated story",
       "type": "video",
       "media": "assets/media/story-wh003-lets-share-a-table.mp4",
-      "poster": "assets/media/story-wh003-lets-share-a-table-poster.jpg"
+      "poster": "assets/media/story-wh003-lets-share-a-table-poster.jpg",
+      "focus_card": "50% 49%",
+      "focus_pick": "50% 89%",
+      "card_checked": true
+    },
+    {
+      "content_id": "SP-001",
+      "brand": "Serene Presley",
+      "title": "Deep breath, big smile, showtime",
+      "caption": "Backstage before the show and feeling good in a simple black dress.",
+      "cleared_for_public": true,
+      "completed_at": "2026-12-10T14:49:10+08:00",
+      "category": "influencer-content",
+      "alt": "Serene in a black sleeveless dress on a colourful studio set",
+      "label": "Serene Presley studio work · AI-generated scene",
+      "type": "image",
+      "media": "assets/media/influencer-sp001-backstage-showtime.jpg",
+      "focus_card": "50% 23%",
+      "focus_pick": "50% 100%",
+      "card_checked": true
+    },
+    {
+      "content_id": "SP-002",
+      "brand": "Serene Presley",
+      "title": "Feathers, fresh air and race-day smiles",
+      "caption": "A day at the races in a black dress and a feather fascinator.",
+      "cleared_for_public": true,
+      "completed_at": "2026-12-10T14:49:57+08:00",
+      "category": "influencer-content",
+      "alt": "Serene in a black dress and feather fascinator at a racecourse",
+      "label": "Serene Presley studio work · AI-generated scene",
+      "type": "image",
+      "media": "assets/media/influencer-sp002-race-day.jpg",
+      "focus_card": "50% 25%",
+      "focus_pick": "50% 94%",
+      "card_checked": true
+    },
+    {
+      "content_id": "SP-003",
+      "brand": "Serene Presley",
+      "title": "Red dress, little gift, big smile",
+      "caption": "Events are always more fun with a little surprise gift.",
+      "cleared_for_public": true,
+      "completed_at": "2026-12-10T14:51:07+08:00",
+      "category": "influencer-content",
+      "alt": "Serene seated in an event audience holding a small plush toy",
+      "label": "Serene Presley studio work · AI-generated scene",
+      "type": "image",
+      "media": "assets/media/influencer-sp003-little-gift.jpg",
+      "focus_card": "50% 14%",
+      "focus_pick": "50% 7%",
+      "card_checked": true
+    },
+    {
+      "content_id": "SP-004",
+      "brand": "Serene Presley",
+      "title": "Quiet stage, full heart",
+      "caption": "A quiet moment on stage before the seats fill up.",
+      "cleared_for_public": true,
+      "completed_at": "2026-12-10T14:56:28+08:00",
+      "category": "influencer-content",
+      "alt": "Serene in a white lace dress sitting on the edge of an empty stage",
+      "label": "Serene Presley studio work · AI-generated scene",
+      "type": "image",
+      "media": "assets/media/influencer-sp004-quiet-stage.jpg",
+      "focus_card": "50% 20%",
+      "card_checked": true
     }
   ]
 }
