@@ -1151,6 +1151,23 @@
       "media": "assets/media/influencer-sp004-quiet-stage.jpg",
       "focus_card": "50% 20%",
       "card_checked": true
+    },
+    {
+      "content_id": "GS-027",
+      "brand": "Gaya Selesa",
+      "title": "A Father's Surprise",
+      "caption": "A gold watch for a big moment.",
+      "cleared_for_public": true,
+      "completed_at": "2026-12-10T20:07:14+08:00",
+      "category": "product-skit",
+      "alt": "Product skit of Sophie with classic gold watch with a champagne dial and a black leather strap",
+      "label": "Gaya Selesa studio work · AI presenter",
+      "type": "video",
+      "media": "assets/media/skit-gs027-a-father-s-surprise.mp4",
+      "poster": "assets/media/skit-gs027-a-father-s-surprise-poster.jpg",
+      "card": "assets/media/skit-gs027-a-father-s-surprise-card.jpg",
+      "focus_card": "50% 21%",
+      "card_checked": true
     }
   ]
 }
