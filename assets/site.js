@@ -4,9 +4,9 @@
   const BASE = document.documentElement.dataset.base || '../../';
   const NAMES = {
     'product-still': 'Product Still', 'carousel': 'Carousel', 'slideshow': 'Slideshow',
-    'product-skit': 'Product Skit', 'product-reel': 'Product Reel', 'sharing-video': 'Sharing Video'
+    'product-skit': 'Product Skit', 'product-reel': 'Product Reel', 'sharing-video': 'Sharing Video', 'story-skit': 'Story Skit'
   };
-  const ORDER = ['product-still', 'carousel', 'slideshow', 'product-reel', 'product-skit', 'sharing-video'];
+  const ORDER = ['product-still', 'carousel', 'slideshow', 'product-reel', 'product-skit', 'sharing-video', 'story-skit'];
   const src = p => (p ? BASE + p : '');
 
   function el(tag, attrs, text) {
@@ -118,7 +118,7 @@
     play();
   }
 
-  const needs = document.querySelector('[data-latest],[data-recent],[data-work],[data-reel],[data-thumb],[data-format-demo]');
+  const needs = document.querySelector('[data-svc-page],[data-latest],[data-recent],[data-work],[data-reel],[data-thumb],[data-format-demo]');
   if (!needs) return;
   fetch(BASE + 'assets/work.json', { cache: 'no-cache' }).then(r => r.json()).then(data => {
     const gs = groups(data);
@@ -135,6 +135,21 @@
     document.querySelectorAll('[data-thumb]').forEach(img => {
       const g = gs.find(([c]) => c === img.dataset.thumb); const n = Number(img.dataset.n || 0);
       if (g) { const it = g[1][Math.min(n, g[1].length - 1)]; img.src = wide(it); img.alt = it.alt || it.title; }
+    });
+    // Arrow version: formats A to Z, three in view (one on phones); the arrows move one format at a time, wrapping round
+    document.querySelectorAll('[data-svc-page]').forEach(grid => {
+      const box = grid.parentElement;
+      const cards = [...grid.querySelectorAll(':scope > .svc')].sort((a, b) => a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent));
+      grid.replaceChildren(...cards);
+      let start = 0;
+      const per = () => (window.matchMedia('(max-width:760px)').matches ? 1 : 3);
+      const show = () => { const n = per(); cards.forEach((c, i) => { c.hidden = ((i - start + cards.length) % cards.length) >= n; });
+        const order = cards.map((c, i) => [(i - start + cards.length) % cards.length, c]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+        grid.replaceChildren(...order); };
+      box.querySelector('[data-svc-prev]')?.addEventListener('click', () => { start = (start - 1 + cards.length) % cards.length; show(); });
+      box.querySelector('[data-svc-next]')?.addEventListener('click', () => { start = (start + 1) % cards.length; show(); });
+      window.addEventListener('resize', show);
+      show();
     });
     document.querySelectorAll('[data-reel]').forEach(b => renderReel(b, gs));
     document.querySelectorAll('[data-work]').forEach(b => renderWork(b, gs));

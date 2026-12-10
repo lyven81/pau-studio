@@ -48,7 +48,7 @@ h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;color:var
 .head{text-align:center;max-width:720px;margin:0 auto 44px}.head h2{font-size:clamp(24px,2.6vw,32px);line-height:1.3;margin:0 0 12px}.head p{color:var(--muted);margin:0}
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .svc{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;text-align:center;box-shadow:0 6px 20px #2c2c2b0d}
-.svc img{width:100%;aspect-ratio:16/10;object-fit:cover}.svc img[data-thumb="product-reel"],.svc img[data-thumb="sharing-video"]{object-position:center 18%}.svc div{padding:20px 22px 26px}
+.svc img{width:100%;aspect-ratio:16/10;object-fit:cover}.svc img[data-thumb="product-reel"],.svc img[data-thumb="sharing-video"]{object-position:center 18%}.svc img[data-thumb="story-skit"]{object-position:center 72%}.svc div{padding:20px 22px 26px}
 .svc h3{font-size:19px;margin:0 0 10px}.svc p{color:var(--muted);font-size:14.5px;margin:0 0 18px}
 .svc .btn{padding:8px 16px;font-size:11.5px}
 .contact-split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
@@ -71,3 +71,4 @@ h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;color:var
 .label{background:var(--soft);color:var(--muted)}.slides-nav button{border:1px solid var(--line);background:#fff;border-radius:4px;padding:5px 12px}
 @media(max-width:860px){.split,.contact-split,.svc-grid,.foot .cols{grid-template-columns:1fr}.split.flip>:first-child{order:0}.menu-btn{display:block}.top nav{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;gap:14px;padding:20px 5%;border-bottom:1px solid var(--line)}.menu-open .top nav{display:flex}.hero .bg{grid-template-columns:1fr}.hero .bg img+img{display:none}}
 .split.flip>:first-child{order:2}
+.svc-page>.svc[hidden]{display:none}.svc-arrows{display:flex;justify-content:center;gap:14px;margin-top:20px}.svc-arrow{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:20px;line-height:1;cursor:pointer;color:inherit}.svc-arrow:hover{border-color:currentColor}

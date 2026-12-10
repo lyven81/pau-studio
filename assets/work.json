@@ -6,7 +6,8 @@
     "slideshow",
     "product-skit",
     "product-reel",
-    "sharing-video"
+    "sharing-video",
+    "story-skit"
   ],
   "items": [
     {
@@ -901,6 +902,48 @@
       "label": "Gaya Selesa studio work · AI-generated scene",
       "type": "image",
       "media": "assets/media/still-gs020-early-walk-before-the-city-wakes.jpg"
+    },
+    {
+      "content_id": "WH-001",
+      "brand": "Warm Heart",
+      "title": "A Little Gesture of Kindness",
+      "caption": "Two passers-by stop to help a woman on crutches gather her spilled groceries.",
+      "cleared_for_public": true,
+      "completed_at": "2026-12-10T08:58:58+08:00",
+      "category": "story-skit",
+      "alt": "Story skit of two passers-by helping a woman on crutches pick up her groceries",
+      "label": "Warm Heart studio work · AI-generated story",
+      "type": "video",
+      "media": "assets/media/story-wh001-a-little-gesture-of-kindness.mp4",
+      "poster": "assets/media/story-wh001-a-little-gesture-of-kindness-poster.jpg"
+    },
+    {
+      "content_id": "WH-002",
+      "brand": "Warm Heart",
+      "title": "Just a Moment",
+      "caption": "A young man holds the mall door for an elderly man and tells him to take his time.",
+      "cleared_for_public": true,
+      "completed_at": "2026-12-10T10:11:14+08:00",
+      "category": "story-skit",
+      "alt": "Story skit of a young man holding a glass door open for an elderly man with a walking stick",
+      "label": "Warm Heart studio work · AI-generated story",
+      "type": "video",
+      "media": "assets/media/story-wh002-just-a-moment.mp4",
+      "poster": "assets/media/story-wh002-just-a-moment-poster.jpg"
+    },
+    {
+      "content_id": "WH-003",
+      "brand": "Warm Heart",
+      "title": "Let's Share a Table",
+      "caption": "At a full kopitiam, a young woman invites an auntie to share her table.",
+      "cleared_for_public": true,
+      "completed_at": "2026-12-10T10:39:44+08:00",
+      "category": "story-skit",
+      "alt": "Story skit of a young woman inviting an elderly woman to share her kopitiam table",
+      "label": "Warm Heart studio work · AI-generated story",
+      "type": "video",
+      "media": "assets/media/story-wh003-lets-share-a-table.mp4",
+      "poster": "assets/media/story-wh003-lets-share-a-table-poster.jpg"
     }
   ]
 }
