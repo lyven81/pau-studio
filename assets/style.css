@@ -73,3 +73,5 @@ h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;color:var
 .split.flip>:first-child{order:2}
 .svc-page>.svc[hidden]{display:none}.svc-arrows{display:flex;justify-content:center;gap:14px;margin-top:20px}.svc-arrow{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:20px;line-height:1;cursor:pointer;color:inherit}.svc-arrow:hover{border-color:currentColor}
 @media(min-width:861px){.svc-two{grid-template-columns:repeat(2,1fr);max-width:920px}}
+/* brand social icons beside the brand name (founder, 10 Dec 2026, version C) */
+.split h2.hsoc{display:flex;align-items:center;flex-wrap:wrap;gap:14px}.hsoc .ic{display:inline-flex;gap:8px}.hsoc .ic a{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:inline-flex;align-items:center;justify-content:center;transition:.2s}.hsoc .ic a:hover{background:var(--accent);color:#fff}
